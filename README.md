@@ -21,8 +21,6 @@ Passionate about building scalable software and intelligent AI solutions using M
 # 🏆 Certifications
 
 - 🏅 **[Oracle Certified Foundations Associate – Agentic AI (2026)](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B0193EE6DE6CA5DA61D84C5C4D7CB00E6121855E3808DF90EA25026CC9D0C8C3)**
-
-- 🏅 Oracle Certified Foundations Associate – Agentic AI
 - 📅 Issued: July 2026
 - ✅ Valid Until: July 2028
 
