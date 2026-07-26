@@ -7,7 +7,7 @@ AI Engineer | B.Tech CSE (AI) @ VIIT Pune | Generative AI | Agentic AI | Compute
 Passionate about building intelligent AI applications that solve real-world problems using LLMs, Computer Vision, and Agentic AI.
 </p>
 
----
+
 
 # 👨‍💻 About Me
 
@@ -27,14 +27,7 @@ Passionate about building intelligent AI applications that solve real-world prob
   - Database Management Systems
   - Operating Systems
   - REST APIs & Full-Stack Development
-- 🌱 Currently exploring:
-  - OpenAI Agents SDK
-  - Model Context Protocol (MCP)
-  - Enterprise AI Systems
-  - Multi-Agent Applications
-  - System Design Fundamentals
 
----
 
 # 🏆 Certifications
 
@@ -49,7 +42,6 @@ Passionate about building intelligent AI applications that solve real-world prob
 - 📅 Issued: July 2026
 - ✅ Valid Until: July 2028
 
----
 
 # 💼 Experience
 
@@ -62,66 +54,15 @@ Tech Stack:
 
 Python • Scikit-Learn • React • Node.js • MongoDB
 
----
 
 # 🚀 Featured Projects
 
-## 🚦 QR4Change – AI Powered Smart Civic Grievance Management
-
-- AI-powered QR complaint reporting system
-- Image Classification
-- Object Detection
-- Urgency Prediction
-- Fake Complaint Detection
-
-**Tech**
-
-React • Express • MongoDB • Django • YOLO • InceptionV3 • ELECTRA
-
----
-
-## 🎤 Explainable AI Interview Coaching System
-
-AI-powered interview preparation platform using
-
-- Gemini
-- Whisper
-- NLP
-- Librosa
-- XGBoost
-
-Provides
-
-- Interview Question Generation
-- Speech Analysis
-- Confidence Prediction
-- Explainable Feedback
-
----
-
-## 👷 Vision Based Safety Monitoring System
-
-IEEE Published Research
-
-Detects
-
-- Helmet
-- Safety Vest
-- Unsafe Worker Behaviour
-
-using
-
-YOLOv8 + Pose Estimation
-
----
-
-## ⚙️ Impeller Diameter Prediction
-
-Industry ML Project
-
-Predicts pump impeller diameter from industrial testing data.
-
----
+| Project | Description | Tech Stack |
+|---------|-------------|------------|
+| 🚦 **[QR4Change](YOUR_REPO_LINK)** | AI-powered smart civic grievance management system using Computer Vision & NLP. | React • Django • MongoDB • YOLO11n • ELECTRA |
+| 🎤 **[AI Interview Coaching System](YOUR_REPO_LINK)** | Explainable AI platform for interview preparation with speech analysis and personalized feedback. | FastAPI • Gemini • Whisper • XGBoost • React |
+| 👷 **[Vision-Based Safety Monitoring](YOUR_REPO_LINK)** | IEEE research project for real-time PPE compliance monitoring using Computer Vision. | YOLOv8 • OpenCV • Pose Estimation |
+| ⚙️ **[Impeller Diameter Prediction](YOUR_REPO_LINK)** | Industry ML solution for predicting optimal pump impeller diameters. | Python • Scikit-learn • React • Node.js |
 
 # 📄 Publications
 
@@ -129,13 +70,13 @@ Predicts pump impeller diameter from industrial testing data.
 
 **Vision-Based Safety Monitoring at Construction Sites Using YOLOv8 and Human Pose Estimation**
 
----
+
 
 ## International Conference
 
 **QR4Change: AI-Powered Smart Civic Grievance Management System**
 
----
+
 
 # 💻 Tech Stack
 
@@ -148,7 +89,7 @@ Predicts pump impeller diameter from industrial testing data.
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" /> |
 | **Cloud** | Oracle Cloud Infrastructure (OCI) • Vercel • Railway |
 
----
+
 
 # 🌱 Currently Learning
 
